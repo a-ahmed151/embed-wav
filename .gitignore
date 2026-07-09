@@ -1,0 +1,6 @@
+.venv
+peaks
+*.swp
+*.wav
+*.txt
+*.aup3
